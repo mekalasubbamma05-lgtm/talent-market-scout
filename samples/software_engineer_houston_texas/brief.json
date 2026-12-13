@@ -1,0 +1,88 @@
+{
+  "summary": "The software engineer market in Houston, Texas features 94 relevant postings, with top employers including Elastic, JPMorgan Chase, and Actalent. Median pay stands at USD 140,000 per year, and the most requested skills are Software Engineering, AI, C++, Java, and Python.",
+  "insights": [
+    {
+      "finding": "94 relevant postings found, 58 from the last 14 days.",
+      "confidence": "High",
+      "postings": 94
+    },
+    {
+      "finding": "Top employers: Elastic (12), JPMorgan Chase (8), Actalent (6).",
+      "confidence": "Medium",
+      "postings": 26
+    },
+    {
+      "finding": "Median pay is USD 140,000 per year (middle 50%: 106,575 to 149,650). 12% of posts show pay.",
+      "confidence": "Medium",
+      "postings": 11
+    },
+    {
+      "finding": "Most requested skills: Software Engineering (31), AI (9), C++ (8), Java (8), Python (7).",
+      "confidence": "High",
+      "postings": 31
+    }
+  ],
+  "recommendations": {
+    "job_title": "Software Engineer",
+    "salary_band": {
+      "low": 106575,
+      "median": 140000,
+      "high": 149650
+    },
+    "currency_and_period": "USD per year",
+    "top_skills": [
+      "Software Engineering",
+      "AI",
+      "C++",
+      "Java",
+      "Python"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "Many employers want the same profile, as indicated by multiple active postings from top companies."
+  },
+  "run_notes": {
+    "questions_and_answers": [
+      {
+        "question": "Could you specify what type of engineer you are looking for, such as Software, Mechanical, or Civil?",
+        "answer": "software"
+      },
+      {
+        "question": "Which city or region in Texas would you like to search in?",
+        "answer": "dollar"
+      },
+      {
+        "question": "Which city or region in Texas would you like to search in?",
+        "answer": "Houston"
+      }
+    ],
+    "postings_analysed": 94,
+    "removed_as_irrelevant": 0,
+    "searches": [
+      {
+        "what": "software engineer",
+        "max_days_old": 30,
+        "where": "Houston, Texas",
+        "country": "us",
+        "found": 100
+      }
+    ],
+    "notes": [
+      "Skills come from shortened job descriptions, so they may be undercounted.",
+      "Very low pay figures are assumed to be hourly or monthly and converted to yearly."
+    ]
+  },
+  "sample_postings": [
+    "https://www.adzuna.com/land/ad/5984561747",
+    "https://www.adzuna.com/land/ad/5994771972",
+    "https://www.adzuna.com/land/ad/5996233695",
+    "https://www.adzuna.com/land/ad/5996789173",
+    "https://www.adzuna.com/land/ad/5994772110",
+    "https://www.adzuna.com/land/ad/5973258212",
+    "https://www.adzuna.com/land/ad/5973283770",
+    "https://www.adzuna.com/land/ad/5993502164",
+    "https://www.adzuna.com/land/ad/5993502122",
+    "https://www.adzuna.com/land/ad/5993502863"
+  ]
+}

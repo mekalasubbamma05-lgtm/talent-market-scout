@@ -1,0 +1,84 @@
+{
+  "summary": "The Chennai market for Full Stack Developer features 37 relevant postings with 12 from the last 14 days. The median pay is INR 1,325,000 per year with Java, Angular, and React as the most requested skills. Top employers currently hiring include Citigroup.",
+  "insights": [
+    {
+      "finding": "37 relevant postings found, 12 from the last 14 days.",
+      "confidence": "High",
+      "postings": 37
+    },
+    {
+      "finding": "Top employers: Citigroup (10), CRUX (2), UnitedHealth Group (2).",
+      "confidence": "Medium",
+      "postings": 14
+    },
+    {
+      "finding": "Median pay is INR 1,325,000 per year (middle 50%: 912,500 to 1,737,500). 5% of posts show pay.",
+      "confidence": "Low",
+      "postings": 2
+    },
+    {
+      "finding": "Most requested skills: Java (16), Angular (10), React (10), AWS (6), Python (5).",
+      "confidence": "Medium",
+      "postings": 16
+    }
+  ],
+  "recommendations": {
+    "job_title": "Full Stack Developer",
+    "salary_band": {
+      "low": 912500,
+      "median": 1325000,
+      "high": 1737500
+    },
+    "currency_and_period": "INR per year",
+    "top_skills": [
+      "Java",
+      "Angular",
+      "React",
+      "AWS",
+      "Python"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "Multiple employers like Citigroup are actively posting for this profile."
+  },
+  "run_notes": {
+    "questions_and_answers": [],
+    "postings_analysed": 37,
+    "removed_as_irrelevant": 7,
+    "searches": [
+      {
+        "what": "Full Stack Developer fresher",
+        "max_days_old": 30,
+        "country": "in",
+        "where": "Chennai",
+        "found": 2
+      },
+      {
+        "country": "in",
+        "max_days_old": 60,
+        "what": "Full Stack Engineer",
+        "where": "Chennai",
+        "found": 45
+      }
+    ],
+    "notes": [
+      "Assumed 'full stack' means Full Stack Developer",
+      "Posts were not filtered or verified for experience level or work mode.",
+      "Skills come from shortened job descriptions, so they may be undercounted.",
+      "Very low pay figures are assumed to be hourly or monthly and converted to yearly."
+    ]
+  },
+  "sample_postings": [
+    "https://www.adzuna.in/details/5977501551",
+    "https://www.adzuna.in/details/5947657301",
+    "https://www.adzuna.in/details/5980745289",
+    "https://www.adzuna.in/details/5997131665",
+    "https://www.adzuna.in/details/5995668838",
+    "https://www.adzuna.in/details/6002066053",
+    "https://www.adzuna.in/details/5978989742",
+    "https://www.adzuna.in/details/5977570698",
+    "https://www.adzuna.in/details/5961887865",
+    "https://www.adzuna.in/details/5963432670"
+  ]
+}

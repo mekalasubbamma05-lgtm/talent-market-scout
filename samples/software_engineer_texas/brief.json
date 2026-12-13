@@ -1,0 +1,85 @@
+{
+  "summary": "The software engineer market in Texas features 99 relevant postings, with 78 from the last 14 days. Top employers include Elastic, DataAnnotation, and Harris Corporation, while median pay stands at USD 188,000 per year.",
+  "insights": [
+    {
+      "finding": "99 relevant postings found, 78 from the last 14 days.",
+      "confidence": "High",
+      "postings": 99
+    },
+    {
+      "finding": "Top employers: Elastic (18), DataAnnotation (14), Harris Corporation (7).",
+      "confidence": "High",
+      "postings": 39
+    },
+    {
+      "finding": "Median pay is USD 188,000 per year (middle 50%: 149,375 to 207,500). 8% of posts show pay.",
+      "confidence": "Low",
+      "postings": 8
+    },
+    {
+      "finding": "Most requested skills: Devops (13), Front-End (12), Machine Learning (12), Full-Stack (12), Back-End (12).",
+      "confidence": "Medium",
+      "postings": 13
+    }
+  ],
+  "recommendations": {
+    "job_title": "Software Engineer",
+    "salary_band": {
+      "low": 149375,
+      "median": 188000,
+      "high": 207500
+    },
+    "currency_and_period": "USD per year",
+    "top_skills": [
+      "Devops",
+      "Front-End",
+      "Machine Learning",
+      "Full-Stack",
+      "Back-End"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "High employer demand is indicated by numerous active job postings from top companies."
+  },
+  "run_notes": {
+    "questions_and_answers": [
+      {
+        "question": "Could you please specify the type of engineering role you are looking for, such as Software Engineer, Mechanical Engineer, or Civil Engineer?",
+        "answer": "software engineer"
+      },
+      {
+        "question": "Could you narrow down the location within Texas, such as Austin, Dallas, or Houston?",
+        "answer": "Texas"
+      }
+    ],
+    "postings_analysed": 99,
+    "removed_as_irrelevant": 0,
+    "searches": [
+      {
+        "what": "software engineer",
+        "max_days_old": 30,
+        "where": "Texas",
+        "country": "us",
+        "found": 100
+      }
+    ],
+    "notes": [
+      "Location is Texas as a whole",
+      "Skills come from shortened job descriptions, so they may be undercounted.",
+      "Very low pay figures are assumed to be hourly or monthly and converted to yearly."
+    ]
+  },
+  "sample_postings": [
+    "https://www.adzuna.com/land/ad/5996272974",
+    "https://www.adzuna.com/land/ad/5996272986",
+    "https://www.adzuna.com/land/ad/5996272924",
+    "https://www.adzuna.com/land/ad/5996272946",
+    "https://www.adzuna.com/land/ad/5984561747",
+    "https://www.adzuna.com/land/ad/5975947797",
+    "https://www.adzuna.com/land/ad/5983535988",
+    "https://www.adzuna.com/land/ad/6000490841",
+    "https://www.adzuna.com/land/ad/5989969751",
+    "https://www.adzuna.com/land/ad/5989970167"
+  ]
+}

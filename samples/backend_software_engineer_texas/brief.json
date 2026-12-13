@@ -1,0 +1,87 @@
+{
+  "summary": "The Texas market for Backend Software Engineers features 16 relevant postings with a median pay of USD 167,500 per year. Top employers include Cisco and Veryable Inc, while frequently requested skills feature Java.",
+  "insights": [
+    {
+      "finding": "16 relevant postings found, 11 from the last 14 days.",
+      "confidence": "Medium",
+      "postings": 16
+    },
+    {
+      "finding": "Top employers: Cisco (3), Veryable Inc (2), Self Financial (1).",
+      "confidence": "Low",
+      "postings": 6
+    },
+    {
+      "finding": "Median pay is USD 167,500 per year (middle 50%: 164,872 to 173,350). 31% of posts show pay.",
+      "confidence": "Low",
+      "postings": 5
+    },
+    {
+      "finding": "Most requested skills: Java (2), AWS (1), Domain-Driven Design (1), Angular (1), C# (1).",
+      "confidence": "Low",
+      "postings": 2
+    }
+  ],
+  "recommendations": {
+    "job_title": "Backend Software Engineer",
+    "salary_band": {
+      "low": 164872,
+      "median": 167500,
+      "high": 173350
+    },
+    "currency_and_period": "USD per year",
+    "top_skills": [
+      "Java",
+      "AWS",
+      "Domain-Driven Design",
+      "Angular",
+      "C#"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "There are active postings from multiple employers competing for talent in the region."
+  },
+  "run_notes": {
+    "questions_and_answers": [
+      {
+        "question": "What specific city or area in Texas are you looking in?",
+        "answer": "dollar"
+      },
+      {
+        "question": "What kind of software engineer role are you interested in, such as Frontend, Backend, or Full Stack?",
+        "answer": "backend"
+      }
+    ],
+    "postings_analysed": 16,
+    "removed_as_irrelevant": 18,
+    "searches": [
+      {
+        "where": "texas",
+        "max_days_old": 30,
+        "country": "us",
+        "what": "backend software engineer",
+        "found": 35
+      }
+    ],
+    "notes": [
+      "Location is Texas, US as specified by user",
+      "Role is Backend Software Engineer based on previous answer",
+      "Only 16 relevant postings after 0 broadened searches. Treat this brief as directional.",
+      "Skills come from shortened job descriptions, so they may be undercounted.",
+      "Very low pay figures are assumed to be hourly or monthly and converted to yearly."
+    ]
+  },
+  "sample_postings": [
+    "https://www.adzuna.com/details/5997015107",
+    "https://www.adzuna.com/details/5989702514",
+    "https://www.adzuna.com/details/5971595144",
+    "https://www.adzuna.com/details/5998948344",
+    "https://www.adzuna.com/details/5974936128",
+    "https://www.adzuna.com/details/5978026926",
+    "https://www.adzuna.com/details/5974342372",
+    "https://www.adzuna.com/details/5999247465",
+    "https://www.adzuna.com/details/5999906042",
+    "https://www.adzuna.com/details/5999906028"
+  ]
+}

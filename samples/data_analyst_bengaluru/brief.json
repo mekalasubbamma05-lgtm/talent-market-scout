@@ -1,0 +1,75 @@
+{
+  "summary": "The data analyst market in Bengaluru features 46 relevant postings, with 34 coming from the last 14 days. The median pay stands at INR 1,450,000 per year, though only 11% of posts disclose compensation.",
+  "insights": [
+    {
+      "finding": "46 relevant postings found, 34 from the last 14 days.",
+      "confidence": "High",
+      "postings": 46
+    },
+    {
+      "finding": "Top employers: Smiths Detection (2), Target (2), Eurofins GSC IT DC (2).",
+      "confidence": "Low",
+      "postings": 6
+    },
+    {
+      "finding": "Median pay is INR 1,450,000 per year (middle 50%: 1,100,000 to 1,600,000). 11% of posts show pay.",
+      "confidence": "Low",
+      "postings": 5
+    },
+    {
+      "finding": "Most requested skills: SQL (4), Power BI (2), Python (2), Power Query (1), DAX (1).",
+      "confidence": "Low",
+      "postings": 4
+    }
+  ],
+  "recommendations": {
+    "job_title": "Data Analyst",
+    "salary_band": {
+      "low": 1100000,
+      "median": 1450000,
+      "high": 1600000
+    },
+    "currency_and_period": "INR per year",
+    "top_skills": [
+      "SQL",
+      "Power BI",
+      "Python",
+      "Power Query",
+      "DAX"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "Many employers want the same profile based on active job post demand."
+  },
+  "run_notes": {
+    "questions_and_answers": [],
+    "postings_analysed": 46,
+    "removed_as_irrelevant": 52,
+    "searches": [
+      {
+        "country": "in",
+        "what": "Data Analyst",
+        "where": "Bengaluru",
+        "max_days_old": 30,
+        "found": 100
+      }
+    ],
+    "notes": [
+      "Skills come from shortened job descriptions, so they may be undercounted.",
+      "Very low pay figures are assumed to be hourly or monthly and converted to yearly."
+    ]
+  },
+  "sample_postings": [
+    "https://www.adzuna.in/details/5983734064",
+    "https://www.adzuna.in/details/5989783492",
+    "https://www.adzuna.in/details/5972370915",
+    "https://www.adzuna.in/details/5982300432",
+    "https://www.adzuna.in/details/6000805227",
+    "https://www.adzuna.in/details/6002220974",
+    "https://www.adzuna.in/details/5972408749",
+    "https://www.adzuna.in/details/5996767200",
+    "https://www.adzuna.in/details/5987233012",
+    "https://www.adzuna.in/details/5988869393"
+  ]
+}

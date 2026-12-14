@@ -47,6 +47,9 @@ Decide if this is clear enough to search job posts.
 It is NOT clear if the role could mean very different jobs (for example "Engineer" or "Manager"),
 or the location is too broad to know what the user wants (for example a large state like Texas).
 If an earlier answer already settles a point, do not ask about it again.
+If an answer does not really answer its question (for example "dollar" when asked for a city),
+the point is NOT settled: set is_clear to False and ask that question again, giving examples.
+Do not silently replace a meaningless answer with your own guess.
 Do not ask about optional details such as salary or seniority.
 If the user says the whole state or country is fine, that is clear."""
     request = ask_structured(Understanding, prompt).model_dump()
@@ -149,6 +152,8 @@ def write_brief(state: State):
     stats, request = state["stats"], state["request"]
     notes = list(state.get("notes", [])) + list(request.get("assumptions", []))
     insights = build_insights(stats)
+    if not request.get("is_clear", True):
+        notes.append(f"Still unclear after {MAX_CLARIFY} rounds of questions, so a best guess was used.")
 
     if stats["postings"] < MIN_POSTINGS:
         notes.append(f"Only {stats['postings']} relevant postings after {state.get('retries', 0)} "
